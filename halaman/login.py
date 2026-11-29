@@ -59,7 +59,7 @@ def login_diingat():
 
 
 # menyimpan atau menghapus tanda login di browser
-# skrip ditampilkan di setiap halaman selama login, supaya pasti sempat dijalankan oleh browser
+
 def jalankan_skrip_cookie():
     if st.session_state.pop("aksi_cookie", None) == "hapus":
         # keluar dari aplikasi: cookie dan "ingat saya" dihapus
